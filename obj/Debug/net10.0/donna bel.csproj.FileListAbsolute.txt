@@ -1,0 +1,14 @@
+C:\donna bel\obj\Debug\net10.0\donna bel.GeneratedMSBuildEditorConfig.editorconfig
+C:\donna bel\obj\Debug\net10.0\donna bel.AssemblyInfoInputs.cache
+C:\donna bel\obj\Debug\net10.0\donna bel.AssemblyInfo.cs
+C:\donna bel\obj\Debug\net10.0\donna bel.csproj.CoreCompileInputs.cache
+C:\donna bel\bin\Debug\net10.0\donna bel.exe
+C:\donna bel\bin\Debug\net10.0\donna bel.deps.json
+C:\donna bel\bin\Debug\net10.0\donna bel.runtimeconfig.json
+C:\donna bel\bin\Debug\net10.0\donna bel.dll
+C:\donna bel\bin\Debug\net10.0\donna bel.pdb
+C:\donna bel\obj\Debug\net10.0\donna bel.dll
+C:\donna bel\obj\Debug\net10.0\refint\donna bel.dll
+C:\donna bel\obj\Debug\net10.0\donna bel.pdb
+C:\donna bel\obj\Debug\net10.0\donna bel.genruntimeconfig.cache
+C:\donna bel\obj\Debug\net10.0\ref\donna bel.dll
